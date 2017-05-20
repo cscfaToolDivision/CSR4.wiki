@@ -27,3 +27,5 @@ $loader = new MetadataLoader([$aParser, $anotherParser], $cachePool);
 
 $loader->setCache($cachePool);
 ```
+
+The loader will automatically store the result of each loading in a specific item to avoid conflict between metadatas.
