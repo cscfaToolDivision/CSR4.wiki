@@ -9,9 +9,7 @@ A second target for the loader is to improve as possible the loading performance
 The loader will store a set of parser and will ask them for support capacity when loading. The parsed result will be encapsulated by the loader to be merged when requested.
 
 ```php
-$loader = new MetadataLoader();
-$loader->addParser($aParser);
-$loader->addParser($anotherParser);
+$loader = new MetadataLoader([$aParser, $anotherParser]);
 
 $loader->load($anyMetadataSet);
 $loader->load($anyOtherMetadataSet);
@@ -20,3 +18,12 @@ $loader->load($otherOneMetadataSet);
 $loader->getMetadatas();
 ```
 
+### Caching metadata
+
+The loader is able to cache the metadatas after the parsing system. To achieve this, the loader will receive a CacheItemPoolInterface, accordingly with the php fig PSR-6.
+
+```php
+$loader = new MetadataLoader([$aParser, $anotherParser], $cachePool);
+
+$loader->setCache($cachePool);
+```
