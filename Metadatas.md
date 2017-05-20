@@ -1,10 +1,10 @@
-### Use case
+## Use case
 
 Mapping a DTO to an object aim to allow a mapping from properties that not are named as the target property or to an object that not already exist in the runtime context. It's also possible to map data with an unconformity state regarding the receiver object validity.
 
 In this feature context the CSR4 metadatas allow to specify a large set of configuration regarding the mapping flow to perform. This metadata system is needed to perform the right matching between DTO and mapped object regardless to the user but accordingly between the classes or instances of the given elements and the metadata specifications.
 
-#### Basic usage
+### Basic usage
 
 ```php
 $resolverFactory = new ResolverFactory();
@@ -32,4 +32,20 @@ $loader->load(
         ]
     ]
 );
+
+$loader->getMetadatas();
 ```
+
+___The resolver factory and option validator :___
+
+These objects are in charge of validate the objects and object properties metadata structure. They are needed by the PhpMetadataParser.
+
+___The PHP metadata parser :___
+
+The php metadata parser is the default metadata parser of the library. It is able to parse a given array to transform it into metadata objects, usable by the other pieces of the system.
+
+Each parser is able to guess it's support capability for the given metadata format.
+
+___The Metadata Loader :___
+
+The metadata loader is a container of multiple parsers. When the load method is called, the loader ask each parser for support and use the one that is more obvious to parse the given elements.
