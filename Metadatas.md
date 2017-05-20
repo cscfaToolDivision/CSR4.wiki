@@ -65,4 +65,12 @@ In the given example, the complete structure is exposed.
     'factory' => <string>,    // A scalar string value. This element is optional
     'properties' => <array>   // An array of properties level. This element is optional
 ];
+
+// PropertyMetadata level
+[
+    'property' => <string>,     // A scalar string value. This element is required
+    'target' => <string>,       // A scalar string value. This element is required
+    'transformer' => <string>,  // A scalar string value. This element is optional
+    'group' => <array>,         // An array of scalar string. This element is optional
+];
 ```
