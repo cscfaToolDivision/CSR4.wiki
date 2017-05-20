@@ -50,6 +50,8 @@ ___The Metadata Loader :___
 
 The metadata loader is a container of multiple parsers. When the load method is called, the loader ask each parser for support and use the one that is more obvious to parse the given elements.
 
+[Learn more about MetadataLoader.](../Metadata-loader)
+
 ### The PHP metadata format
 
 The more basic usage of the metadata loading is to use native php array to load metadata. the loader accept an array of object metadata as input. Each object metadata will contain a set of properties mapping.
