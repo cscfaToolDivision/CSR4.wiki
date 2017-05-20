@@ -81,3 +81,9 @@ ___ObjectMetadata level :___
  * __mapper :__ define the mapper class to use for complete the mapping. When define, the mappers will consider that they are dedicated when theyr class match the given one.
  * __factory :__ define the factory to use when no objet are provided to complete the mapping. As the apper element, the factories will consider that they are dedicated if them class match the given one.
  * __properties :__ define the properties to map to.
+
+___PropertyMetadata level :___
+ * __property :__ define the DTO property name to use during the mapping process. It's used jointly with the target element.
+ * __target :__ define the object proeprty name to use during the mapping process. It's used jointly with the property element.
+ * __transformer :__ define the transformer name to use during the mapping process to transform the data.
+ * __group :__ define a set of group for the property. This set is used to ignore the mapping of the property when this set does not match the set of group specify during the mapping process. 
