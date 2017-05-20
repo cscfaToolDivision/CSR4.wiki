@@ -74,3 +74,10 @@ In the given example, the complete structure is exposed.
     'group' => <array>,         // An array of scalar string. This element is optional
 ];
 ```
+
+___ObjectMetadata level :___
+ * __dto :__ define the dto class to select the current metadata when mapping. It used jointly with the class element.
+ * __class :__ define the object class to select the current metadata when mapping. It used jointly with the dto element.
+ * __mapper :__ define the mapper class to use for complete the mapping. When define, the mappers will consider that they are dedicated when theyr class match the given one.
+ * __factory :__ define the factory to use when no objet are provided to complete the mapping. As the apper element, the factories will consider that they are dedicated if them class match the given one.
+ * __properties :__ define the properties to map to.
