@@ -49,3 +49,20 @@ Each parser is able to guess it's support capability for the given metadata form
 ___The Metadata Loader :___
 
 The metadata loader is a container of multiple parsers. When the load method is called, the loader ask each parser for support and use the one that is more obvious to parse the given elements.
+
+### The PHP metadata format
+
+The more basic usage of the metadata loading is to use native php array to load metadata. the loader accept an array of object metadata as input. Each object metadata will contain a set of properties mapping.
+
+In the given example, the complete structure is exposed.
+
+```php
+// ObjectMetadata level
+[
+    'dto' => <string>,        // A scalar string value. This element is required
+    'class' => <string>,      // A scalar string value. This element is required
+    'mapper' => <string>,     // A scalar string value. This element is optional
+    'factory' => <string>,    // A scalar string value. This element is optional
+    'properties' => <array>   // An array of properties level. This element is optional
+];
+```
