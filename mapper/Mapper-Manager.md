@@ -47,6 +47,14 @@ The mapping process must be acheive by a mapper. A set of mapper can be stored b
 
 When __mapToObject__ method is called, the object become an optional argument. In this case, a set of factory must be encapsulated into the mapper manager to allow the automatic instantiation of it. The factory used for this object will be resolved by the factory resolver.
 
+```php
+$manager = new GenericMapperManager();
+
+$manager->addFactory(new MyObjectFactory());
+$mappedObject = $manager->mapToObject($dto);
+
+```
+
 > Note
 >
 > Using factories can lead ambiguous resolution and should be discouraged when using generic DTO
