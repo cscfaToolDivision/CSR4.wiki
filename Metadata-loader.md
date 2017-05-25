@@ -43,4 +43,4 @@ The built-in metadata loader is instantiated into production mode, in other word
 
 ### Linked resources
 
- * [Metadatas](https://github.com/cscfaToolDivision/CSR4/wiki/Metadatas)
+ * [Metadatas](./Metadatas)
