@@ -63,3 +63,4 @@ $mappedObject = $manager->mapToObject($dto);
 
  * [Metadatas](./Metadatas)
  * [MetadataLoader](./Metadata-loader)
+ * [Mapper](./Mapper)
