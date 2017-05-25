@@ -2,7 +2,11 @@
 
 The main feature of the mapping library is to offer a mapping service that manage the mapping logic based on metadata and avoid the developers to have to specify the complete information to achieve the process.
 
-### Basic loading logic
+To offer this feature to the library users, the mapper manage will encapsulate the logic of the system as a facade and resolve each parts to reach the result.
+
+### Basic mapping logic
+
+The library offer a generic mapper manager to process the mapping. This manager will receive a set of mapper, and a set of resolvers that select the metadata, mapper and factories to be used accordingly with the given arguments.
 
 ```php
 $loader = new MetadataLoader();
