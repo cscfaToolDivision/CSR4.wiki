@@ -25,3 +25,7 @@ $mapper->setTransformerResolver($transformerResolver);
 
 $manager->addMapper($mapper);
 ```
+
+### Linked resources
+
+ * [Metadatas](./Mapper-Manager.md)
