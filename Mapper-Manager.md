@@ -8,6 +8,8 @@ To offer this feature to the library users, the mapper manage will encapsulate t
 
 The library offer a generic mapper manager to process the mapping. This manager will receive a set of mapper, and a set of resolvers that select the metadata, mapper and factories to be used accordingly with the given arguments.
 
+The metadatas must be injected from the [loader](https://github.com/cscfaToolDivision/CSR4/wiki/Metadata-loader).
+
 ```php
 $loader = new MetadataLoader();
 
@@ -36,6 +38,18 @@ When the mapping process is engaged, the metadata must be resolved, accordingly 
 > Note
 >
 > By using specific DTO and receiver objects, the metadata resolvers will be more accurate than using generics one
+
+#### Mapper resolver
+
+The mapping process must be acheive by a mapper. A set of mapper can be stored by the mapper manager and by this way the one used for the process must be resolved. This process is delegate to a mapper resolver.
+
+#### Factory resolver
+
+When mapToObject method is called, the object become an optional argument. In this case, a set of factory must be encapsulated into the mapper manager to allow the automatic instantiation of it. The factory used for this object will be resolved by the factory resolver.
+
+> Note
+>
+> Using factories can lead ambiguous resolution and should be discouraged when using generic DTO
 
 ### Linked resources
 
