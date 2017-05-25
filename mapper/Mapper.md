@@ -28,4 +28,4 @@ $manager->addMapper($mapper);
 
 ### Linked resources
 
- * [Metadatas](./Mapper-Manager.md)
+ * [Mapper manager](./Mapper-Manager.md)
