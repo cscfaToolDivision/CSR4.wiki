@@ -89,3 +89,7 @@ ___PropertyMetadata level :___
  * __target :__ define the object proeprty name to use during the mapping process. It's used jointly with the property element.
  * __transformer :__ define the transformer name to use during the mapping process to transform the data.
  * __group :__ define a set of group for the property. This set is used to ignore the mapping of the property when this set does not match the set of group specify during the mapping process. 
+
+### Linked resources
+
+ * [MetadataLoader](https://github.com/cscfaToolDivision/CSR4/wiki/Metadata-loader)
