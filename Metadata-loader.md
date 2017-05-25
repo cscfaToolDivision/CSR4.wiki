@@ -29,3 +29,14 @@ $loader->setCache($cachePool);
 ```
 
 The loader will automatically store the result of each loading in a specific item to avoid conflict between metadatas.
+
+#### What about development process ?
+
+During development of feature, it's mandatory to be able to see any changes immediately after the code modification. To enable this feature, the metadata loader can be informed about the debug status of the application. By enabling debug mode, the metadata loader will automatically disable the cache system and return the parsed result of the given metadata.
+
+```php
+$loader->setDebug(true);
+$loader->setDebug(); // automatically set debug to true
+```
+
+The built-in metadata loader is instantiated into production mode, in other word, the debug status is set to false, so the caching system is enabled.
