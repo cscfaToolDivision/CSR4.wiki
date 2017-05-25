@@ -27,6 +27,16 @@ $mappedObject = $manager->mapToObject($dto, []);
 $mappedObject = $manager->mapToDto([], $dto);
 ```
 
+### The resolvers action
+
+#### Metadata resolver
+
+When the mapping process is engaged, the metadata must be resolved, accordingly to the given arguments to define the properties and data transformers to apply.
+
+> Note
+>
+> By using specific DTO and receiver objects, the metadata resolvers will be more accurate than using generics one
+
 ### Linked resources
 
  * [Metadatas](https://github.com/cscfaToolDivision/CSR4/wiki/Metadatas)
