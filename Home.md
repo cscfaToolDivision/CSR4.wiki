@@ -5,9 +5,7 @@ This library offer a mapping system to map a DTO properties to an object, or obj
 ### Basic usage
 
 ```php
-$resolverFactory = new ResolverFactory();
-$optionValidator = new ObjectOptionValidator(new PropertyOptionValidator());
-$parser = new PhpMetadataParser($resolverFactory, $optionValidator);
+$parser = (new PhpMetadataParserBuilder())->getMetadataParser();
 
 $loader = new MetadataLoader();
 $loader->addParser($parser);

@@ -7,9 +7,7 @@ In this feature context the CSR4 metadatas allow to specify a large set of confi
 ### Basic usage
 
 ```php
-$resolverFactory = new ResolverFactory();
-$optionValidator = new ObjectOptionValidator(new PropertyOptionValidator());
-$parser = new PhpMetadataParser($resolverFactory, $optionValidator);
+$parser = (new PhpMetadataParserBuilder())->getMetadataParser();
 
 $loader = new MetadataLoader();
 $loader->addParser($parser);
@@ -35,10 +33,6 @@ $loader->load(
 
 $loader->getMetadatas();
 ```
-
-___The resolver factory and option validator :___
-
-These objects are in charge of validate the objects and object properties metadata structure. They are needed by the PhpMetadataParser.
 
 ___The PHP metadata parser :___
 
