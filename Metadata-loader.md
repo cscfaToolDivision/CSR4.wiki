@@ -40,3 +40,7 @@ $loader->setDebug(); // automatically set debug to true
 ```
 
 The built-in metadata loader is instantiated into production mode, in other word, the debug status is set to false, so the caching system is enabled.
+
+### Linked resources
+
+ * [Metadatas](https://github.com/cscfaToolDivision/CSR4/wiki/Metadatas)
