@@ -8,7 +8,7 @@ To offer this feature to the library users, the mapper manage will encapsulate t
 
 The library offer a generic mapper manager to process the mapping. This manager will receive a set of mapper, and a set of resolvers that select the metadata, mapper and factories to be used accordingly with the given arguments.
 
-The metadatas must be injected from the [loader](../metadata/Metadata-loader).
+The metadatas must be injected from the [loader](./Metadata-loader).
 
 ```php
 $loader = new MetadataLoader();
@@ -53,5 +53,5 @@ When __mapToObject__ method is called, the object become an optional argument. I
 
 ### Linked resources
 
- * [Metadatas](../metadata/Metadatas)
- * [MetadataLoader](../metadata/Metadata-loader)
+ * [Metadatas](./Metadatas)
+ * [MetadataLoader](./Metadata-loader)
