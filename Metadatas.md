@@ -92,4 +92,4 @@ ___PropertyMetadata level :___
 
 ### Linked resources
 
- * [MetadataLoader](https://github.com/cscfaToolDivision/CSR4/wiki/Metadata-loader)
+ * [MetadataLoader](./Metadata-loader)
